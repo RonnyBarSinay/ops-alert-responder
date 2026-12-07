@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "python C:/ops/alerts_inbox.py hook" } ] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "python C:/ops/alerts_inbox.py hook" } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Bash|PowerShell|Write|Edit|NotebookEdit",
+        "hooks": [ { "type": "command", "command": "python C:/ops/responder/responder_guard.py" } ] }
+    ]
+  }
+}
